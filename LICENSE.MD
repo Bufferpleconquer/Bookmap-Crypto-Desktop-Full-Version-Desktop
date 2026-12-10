@@ -6,18 +6,17 @@ Bookmap Crypto Desktop — Windows setup and configuration · Premium workspace 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Bookmap Crypto Desktop** for Windows.
+> **This is the download page.** Use the link below to get **Bookmap Crypto Desktop** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[csmobetxjth.moltora.com](https://csmobetxjth.moltora.com/)** |
-| **Full URL** | `https://csmobetxjth.moltora.com/` |
+| **Direct link** | **[Download](https://spnckkmochk.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[csmobetxjth.moltora.com](https://csmobetxjth.moltora.com/)** in your browser
+1. Open **[Link](https://spnckkmochk.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
